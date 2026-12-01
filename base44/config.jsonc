@@ -1,7 +1,7 @@
 {
   "name": "SYWTC Pitching Agent",
   "description": "Pitching Agent",
-  "visibility": "private",
+  "visibility": "public",
   "site": {
     "installCommand": "npm ci",
     "buildCommand": "npm run build",
