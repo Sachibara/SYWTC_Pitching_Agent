@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffcd02"><title>Pitching Agent · Speak Your Way To Cash®</title></head>
+<body><a class="skip" href="#main">Skip to workspace</a><aside><img class="brand" src="/brand/sywtc-logo.webp" width="621" height="255" alt="Speak Your Way To Cash"><nav id="sections" hidden aria-label="Pitching workspace"><button data-view="research">Find opportunities</button><button data-view="discovery">Daily discovery</button><button data-view="review">Draft a pitch</button><button data-view="delivery">Outreach setup</button></nav><label class="mobile-nav" id="mobile-nav" hidden>Workspace<select id="view-select"></select></label>
+<div id="navProfile" hidden><strong id="profileName"></strong><span id="profilePosition"></span></div></aside>
+<main id="main" tabindex="-1" data-dynamic-content><header><strong class="product">Pitching Agent</strong><span id="workspaceRole">Client workspace</span><button id="account" hidden>Sign out</button></header>
+<div class="masthead"><h1 id="view-title" tabindex="-1">Pitching Agent</h1><time id="workDate"></time></div><p role="status" id="status">Connecting…</p><button id="sign" hidden>Sign in</button>
+<section id="research" hidden><form id="form" hidden><p>Tell us what you sell, who you help and where you want to speak.</p><label>Your brief<textarea id="query" name="query" placeholder="I help … My offer is … I want to speak to … I’m looking for opportunities in …" maxlength="140000" required></textarea></label><button type="button" id="speak" hidden>Dictate</button><button id="submit">Research opportunities</button></form><section id="output" aria-live="polite"></section></section><section id="discovery" hidden>
+<p>Enable discovery to send this public brief to the configured research provider daily and save results to your account.</p>
+<button type="button" id="dailyOn">Save current brief for daily research</button>
+<button type="button" id="dailyOff">Pause daily research</button>
+<button type="button" id="history">View recent research</button>
+<p id="scheduleState" role="status"></p><div role="status" id="dailyResult"></div><div id="savedRuns"></div></section><section id="review" hidden>
+<div id="context"></div>
+<form id="stage"><label>Recipient email<input type="email" name="email" required></label>
+<label>Original research source<input type="url" name="source" required></label>
+<button type="button" id="researchLead">Research this organizer</button><p id="leadStatus" role="status"></p>
+<label>What specific evidence shows this opportunity fits?<textarea name="evidence" required></textarea></label>
+<button id="draftLead" type="button">Draft from this research</button><p id="draftStatus" role="status"></p>
+<label>Approved personalized pitch<textarea name="pitch" required></textarea></label>
+<label>Recipient jurisdiction and documented contact basis<input name="basis" required></label>
+<label><span><input type="checkbox" name="approved" required> I reviewed this contact, its source and the message for my organization.</span></label>
+<label>Recipient country or jurisdiction (required for delivery)<input name="jurisdiction" placeholder="e.g. US"></label>
+<button type="submit" value="stage">Save to lead list</button>
+<details><summary>Enroll in a live delivery campaign</summary>
+<p>The connected campaign handles delivery. Review the approved text, sender identity, physical mailing address, opt-out and contact basis. You are responsible for your contacts and messages.</p>
+<details><summary>Outreach terms and sender requirements</summary>
+<p>Your organization is responsible for its contacts, lawful basis, sender identity, message content, and opt-outs. Check the rules in the recipient’s jurisdiction before enrollment. Keep evidence of consent or an applicable exception where required, and suppress recipients who have opted out.</p>
+<p>For US commercial email, use accurate headers and subject lines, identify advertisements where required, include a valid physical postal address and an opt-out, and honor opt-outs within 10 business days. <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business">FTC guidance</a></p>
+<p>Canadian commercial messages generally require consent, identification and an unsubscribe mechanism, subject to exceptions. For European recipients, check national electronic-marketing rules and the basis for processing personal data. <a href="https://crtc.gc.ca/eng/com500/faq500.htm">Canadian guidance</a> · <a href="https://eur-lex.europa.eu/eli/dir/2002/58/oj">EU electronic privacy directive</a></p>
+<p>Before activating a campaign, verify SPF, DKIM and DMARC alignment in your sending domains and check the volume and reputation of each inbox. The planner’s 500-per-client ceiling does not establish your provider’s available capacity. <a href="https://support.google.com/a/answer/81126">Google sender guidelines</a> · <a href="https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730">Microsoft sender requirements</a></p></details>
+<label><span><input type="checkbox" name="deliveryApproval"> I accept the outreach terms and authorize delivery of this reviewed pitch to this recipient.</span></label>
+<button type="submit" value="enroll">Enroll recipient for delivery</button></details>
+<p role="status" id="stageResult"></p></form>
+</section><section id="delivery" hidden><h2>Sender domains and inboxes</h2>
+<form id="domainForm"><label>Check available sending domains<input name="domains" required></label>
+<button>Check availability</button><p role="status" id="domainResult"></p></form>
+<p><a href="https://app.instantly.ai/app/accounts" target="_blank" rel="noopener noreferrer">Open Instantly email accounts</a> to review pricing and order domains or inboxes in your own workspace.</p>
+<h2>Plan outreach</h2>
+<p>Preview an eight-hour send window using your verified inbox capacities. This calculation runs in your browser.</p>
+<form id="planner">
+<label>Warmed sender inboxes, one address and remaining capacity per line<textarea name="inboxes" placeholder="sender@example.com, 15" required></textarea></label>
+<label>Researched, approved recipients, one address per line<textarea name="prospects" required></textarea></label>
+<label>Suppression list, one address per line<textarea name="suppressed"></textarea></label>
+<label>Already sent for this client today<input type="number" name="sent" min="0" step="1" value="0" required></label>
+<button>Preview plan</button></form><div id="plan-output" role="status"></div></section></main>
+  <script type="module" src="./app.js"></script></body></html>

@@ -1,0 +1,30 @@
+{
+  "name": "Daily opportunity discovery",
+  "trigger": {
+    "config": {
+      "trigger_type": "scheduled",
+      "timezone": "America/New_York",
+      "cron_expression": "0 * * * *"
+    }
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "namespace": "base44",
+      "name": "daily-research",
+      "version": "1.0.0"
+    },
+    "do": [
+      {
+        "research": {
+          "call": "invoke_backend_function",
+          "with": {
+            "function_name": "dailyResearch",
+            "args": {}
+          },
+          "then": "end"
+        }
+      }
+    ]
+  }
+}

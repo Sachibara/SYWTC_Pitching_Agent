@@ -1,0 +1,37 @@
+{
+  "name": "ResearchRun",
+  "type": "object",
+  "properties": {
+    "owner": {
+      "type": "string"
+    },
+    "day": {
+      "type": "string"
+    },
+    "brief": {
+      "type": "string"
+    },
+    "report": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "owner",
+    "day",
+    "brief",
+    "report",
+    "sources"
+  ],
+  "rls": {
+    "create": false,
+    "read": false,
+    "update": false,
+    "delete": false
+  }
+}

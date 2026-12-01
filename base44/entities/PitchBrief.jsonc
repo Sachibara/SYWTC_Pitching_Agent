@@ -1,0 +1,26 @@
+{
+  "name": "PitchBrief",
+  "type": "object",
+  "properties": {
+    "owner": {
+      "type": "string"
+    },
+    "brief": {
+      "type": "string"
+    },
+    "enabled": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "owner",
+    "brief",
+    "enabled"
+  ],
+  "rls": {
+    "create": false,
+    "read": false,
+    "update": false,
+    "delete": false
+  }
+}
