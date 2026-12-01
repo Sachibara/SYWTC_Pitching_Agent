@@ -9,8 +9,8 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@base44/sdk": "^0.8.60",
-    "@base44/vite-plugin": "^1.0.52",
+    "@base44/sdk": "^0.8.64",
+    "@base44/vite-plugin": "^1.0.56",
     "@fontsource/bebas-neue": "5.2.7",
     "@fontsource/poppins": "5.2.7",
     "papaparse": "5.5.3"
